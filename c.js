@@ -1,0 +1,5 @@
+var x=function(){
+    console.log(hello);
+    
+}
+x();
